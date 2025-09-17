@@ -1,0 +1,110 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/Resume.html
+Subject: Resume
+Date: Tue, 16 Sep 2025 20:04:05 -0400
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--qZNWo6616cOstv0LpATXchb1IILBr1J9kjyj9cY08X----"
+
+
+------MultipartBoundary--qZNWo6616cOstv0LpATXchb1IILBr1J9kjyj9cY08X----
+Content-Type: text/html
+Content-ID: <frame-E919E2F67BA0616AD5162E23A6D84B8C@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/Resume.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-763f7a07-aecc-4272-ae69-d3f3d4aec9cf@mhtml.blink" /><l=
+ink rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-4a69c5f0-f671-4329=
+-8ebf-0b612399c1d4@mhtml.blink" />
+   =20
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Resume</title>
+   =20
+  =20
+</head>
+<body>
+    <hr>
+    <h1>Yahir Quiles Ferrer</h1>
+    <hr>
+    <p>A student looking to obtain experience in order to
+acquire enough skills to be a successful person. I am
+also looking forward to improving those skills for my
+future career as a professional.</p>
+<p>quilesyahir18@gmail.com<br>7873999224<br>Carr 811 Barrio Cedro Abajo, Se=
+ctor<br>
+Sabana, Naranjito, Puerto Rico<br>
+00719</p>
+  <h3>EXPERIENCE</h3>
+  <hr>
+  <ul class=3D"a">
+  <li>JUN 2023 - EMBROIDERY EMPLOYEE
+La Prieta Embroidery. Naranjito, PR</li>
+  <li>APRIL 2024 Driver, Store Insider
+MARCOS PIZZA, Naranjito, PR</li>
+
+</ul>
+<br>
+<h3>EDUCATION</h3>
+<hr>
+ <ul class=3D"b">
+  <li>JAN 2022 - JUN 2023 HIGH SCHOOL DEGREE
+
+Ruben Figueroa High School. Naranjito, PR</li>
+  <li>AUG 2023 - PRESENT CYBERSECURITY SCIENCES
+
+Interamerican University of Puerto Rico. Bayam=C3=B3n, PR</li>
+</ul>
+<br>
+<h3>ACHIVEMENTS</h3>
+<hr>
+<ul class=3D"a">
+  <li>Citizenship Medal Award</li>
+  <li>Taekwondos Red belt black stripe holder</li>
+  <li>-Developed a Black Jack Game using Pseudocode</li>
+  </ul>
+<br>
+<h3>SKILLS</h3>
+<hr>
+<ul class=3D"a">
+  <li>fast learner</li>
+  <li>Team worker</li>
+  <li>sociable</li>
+  <li>bilingual</li>
+  <li>soccer</li>
+  <li>gymnastics</li>
+  </ul>
+  <h3>LANGUAGES</h3>
+<hr>
+<ul class=3D"a">
+  <li>Spanish
+Native</li>
+  <li>English
+Intermediate</li>
+  </ul>
+<!-- Code injected by live-server -->
+
+
+</body></html>
+------MultipartBoundary--qZNWo6616cOstv0LpATXchb1IILBr1J9kjyj9cY08X----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-4a69c5f0-f671-4329-8ebf-0b612399c1d4@mhtml.blink
+
+@charset "utf-8";
+=0A
+------MultipartBoundary--qZNWo6616cOstv0LpATXchb1IILBr1J9kjyj9cY08X----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-763f7a07-aecc-4272-ae69-d3f3d4aec9cf@mhtml.blink
+
+@charset "utf-8";
+
+ul.a { list-style-type: circle; }
+
+ul.b { list-style-type: disc; }
+------MultipartBoundary--qZNWo6616cOstv0LpATXchb1IILBr1J9kjyj9cY08X------
